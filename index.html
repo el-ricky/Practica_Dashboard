@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopMaster - Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main>
+        <h1>PRODUCTOS</h1>
+        
+        <div class="barra-superior">
+            <form id="form-busqueda">
+                <input type="search" id="input-busqueda" placeholder="Buscar productos...">
+                <button type="submit">Buscar</button>
+            </form>
+            <button class="btn-nuevo" onclick="window.location.href='agregar.html'">+ Nuevo Producto</button>
+        </div>
+
+        <div class="filtro-categoria">
+            <label>Categoría:</label>
+            <select id="select-categoria">
+                <option value="">Todas las categorías</option>
+            </select>
+        </div>
+
+        <div class="filtro-ordenar">
+            <label>Ordenar por:</label>
+            <select id="select-ordenar">
+                <option value="">Sin ordenar</option>
+                <option value="title-asc">Título (A-Z)</option>
+                <option value="title-desc">Título (Z-A)</option>
+                <option value="price-asc">Precio (Menor a Mayor)</option>
+                <option value="price-desc">Precio (Mayor a Menor)</option>
+            </select>
+        </div>
+
+        <div class="contenedor-productos"></div>
+
+        <div class="controles-paginacion">
+            <button id="btn-anterior">← Anterior</button>
+            <span id="info-pagina">Página 1 de 1</span>
+            <button id="btn-siguiente">Siguiente →</button>
+        </div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
